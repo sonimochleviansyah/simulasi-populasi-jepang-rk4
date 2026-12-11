@@ -12,7 +12,7 @@
 
 **Praktikum Pemodelan dan Simulasi · Modul 10: Runge-Kutta Methods**
 
-[ Demo Aplikasi](#-demo--tautan) · [📓 Notebook](#-struktur-proyek) · [🎥 Video](#-demo--tautan) · [📄 Laporan](#-demo--tautan)
+[ Demo Aplikasi](https://simulasi-populasi-jepang-rk4-pphlvt38gb65yzatuegx4h.streamlit.app/) · [🎥 Video](#-demo--tautan) 
 
 </div>
 
